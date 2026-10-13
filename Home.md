@@ -21,6 +21,19 @@ AI Engineer at IBERDROLA
 3. Clone the main repository to access the exercises:
    `git clone https://github.com/ie-tech-university/programming-with-python-i.git`
 
+## Course Architecture
+```mermaid
+graph TD
+    B1[Block I: Foundations] --> B2[Block II: Data & Automation]
+    B2 --> B3[Block III: Object-Oriented Python]
+    B3 --> B4[Block IV: Web, Data & AI Engineering]
+    
+    style B1 fill:#f9f9f9,stroke:#333,stroke-width:2px
+    style B2 fill:#f9f9f9,stroke:#333,stroke-width:2px
+    style B3 fill:#f9f9f9,stroke:#333,stroke-width:2px
+    style B4 fill:#f9f9f9,stroke:#333,stroke-width:2px
+```
+
 ## Course Roadmap
 
 ### Block I: Professional Foundations
